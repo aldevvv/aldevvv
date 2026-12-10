@@ -1,60 +1,49 @@
 
-![Muhammad Alif - Animated Developer Workspace](https://storage.mhdalif.id/assets/AlDev.gif)
+<!-- Animated Workspace Banner -->
 
-<h1 align="center">Muhammad Alif</h1>
+![AlDev Workspace](https://storage.mhdalif.id/assets/AlDev.gif)
 
-<p align="center">
-  <strong>Software Engineer · Open-Source Developer · Founder of Wicarax</strong>
-</p>
+<br>
 
-<p align="center">
-  Building thoughtful software, reliable systems, and tools for people who build.
-</p>
+<!-- Contributions -->
+
+<h3 align="center">Contributions</h3>
 
 <p align="center">
-  <a href="https://mhdalif.id">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://github.com/aldevvv?tab=repositories">Repositories</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/mhdalif-id">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:hello@mhdalif.id">Email</a>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=aldevvv&bg_color=0D1117&color=8B949E&line=C9D1D9&point=FFFFFF&area=true&area_color=30363D&hide_border=true&hide_title=true&radius=8&height=260"
+    alt="AlDev GitHub Contributions"
+    width="100%"
+  />
 </p>
 
----
+<!-- GitHub Statistics -->
 
-### 01 / About
-
-I'm a software engineer and open-source developer focused on turning ideas into useful, maintainable products. My work spans full-stack applications, AI-powered systems, developer tooling, and infrastructure automation.
-
-I'm also the founder of [Wicarax](https://github.com/Wicarax), where I work on AI-agent-powered software experiences.
-
-I care about clear interfaces, pragmatic architecture, and the details that make software dependable in everyday use.
-
-### 02 / Selected work
-
-| Project | Description |
-| :--- | :--- |
-| **[NexstJS](https://github.com/aldevvv/nexstjs)** | Full-stack scaffolding CLI combining Next.js and NestJS with practical application defaults. |
-| **[Serv1x](https://github.com/aldevvv/serv1x)** | Local-first terminal interface for VPS management, SSH workflows, security audits, and benchmarking. |
-| **[Graphixl](https://github.com/aldevvv/graphixl)** | Open-source tool for creating customizable social cards from URLs with live previews and image exports. |
-| **[ArchRouter](https://github.com/aldevvv/archrouter)** | Headless management and automation for 9Router and Hermes Agent infrastructure. |
-
-<p align="right">
-  <a href="https://github.com/aldevvv?tab=repositories">Explore all repositories →</a>
-</p>
-
-### 03 / Engineering focus
-
-**Product engineering** &nbsp; TypeScript · JavaScript · React · Next.js · Node.js · NestJS
-
-**Systems & data** &nbsp; Python · PostgreSQL · REST APIs · Docker · Linux
-
-**Exploring** &nbsp; AI agents · Automation · Developer experience · Infrastructure
-
-### 04 / Elsewhere
-
-I share projects and writing at **[mhdalif.id](https://mhdalif.id)**. For collaborations, technical discussions, or interesting product ideas, reach out via **[email](mailto:hello@mhdalif.id)** or **[LinkedIn](https://www.linkedin.com/in/mhdalif-id)**.
-
----
+<h3 align="center">GitHub Statistics</h3>
 
 <p align="center">
-  <sub>Designed with restraint. Built with intention.</sub>
+  <img
+    src="https://img.shields.io/github/followers/aldevvv?label=Followers&style=for-the-badge&labelColor=161B22&color=30363D&logo=github&logoColor=white"
+    alt="GitHub Followers"
+  />
+  &nbsp;
+  <img
+    src="https://img.shields.io/github/stars/aldevvv?affiliations=OWNER&label=Stars&style=for-the-badge&labelColor=161B22&color=30363D&logo=github&logoColor=white"
+    alt="Total GitHub Stars"
+  />
+  &nbsp;
+  <img
+    src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faldevvv&query=%24.public_repos&label=Repositories&style=for-the-badge&labelColor=161B22&color=30363D&logo=github&logoColor=white"
+    alt="Public Repositories"
+  />
+</p>
+
+<!-- Current Streak & Best Streak -->
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=aldevvv&hide_total_contributions=true&hide_border=true&background=0D1117&stroke=30363D&ring=C9D1D9&fire=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8B949E&sideLabels=8B949E&dates=8B949E&card_width=650&card_height=190"
+    alt="Current Streak and Best Streak"
+    width="85%"
+  />
 </p>
