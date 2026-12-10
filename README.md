@@ -1,49 +1,20 @@
-
-<!-- Animated Workspace Banner -->
-
-![AlDev Workspace](https://storage.mhdalif.id/assets/AlDev.gif)
-
-<br>
-
-<!-- Contributions -->
-
-<h3 align="center">Contributions</h3>
+![AlDev Animated Workspace](https://storage.mhdalif.id/assets/AlDev.gif)
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=aldevvv&bg_color=0D1117&color=8B949E&line=C9D1D9&point=FFFFFF&area=true&area_color=30363D&hide_border=true&hide_title=true&radius=8&height=260"
-    alt="AlDev GitHub Contributions"
+    src="https://activity-graph.vercel.app/graph?username=aldevvv&bg_color=171718&color=A1A1AA&line=F3F3F3&point=F3F3F3&area=true&area_color=303033&text_color=A1A1AA&hide_border=true&hide_title=true&radius=8&height=280"
+    alt="aldevvv contribution activity graph"
     width="100%"
   />
 </p>
 
-<!-- GitHub Statistics -->
-
-<h3 align="center">GitHub Statistics</h3>
-
 <p align="center">
-  <img
-    src="https://img.shields.io/github/followers/aldevvv?label=Followers&style=for-the-badge&labelColor=161B22&color=30363D&logo=github&logoColor=white"
-    alt="GitHub Followers"
-  />
-  &nbsp;
-  <img
-    src="https://img.shields.io/github/stars/aldevvv?affiliations=OWNER&label=Stars&style=for-the-badge&labelColor=161B22&color=30363D&logo=github&logoColor=white"
-    alt="Total GitHub Stars"
-  />
-  &nbsp;
-  <img
-    src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faldevvv&query=%24.public_repos&label=Repositories&style=for-the-badge&labelColor=161B22&color=30363D&logo=github&logoColor=white"
-    alt="Public Repositories"
-  />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faldevvv&query=%24.followers&label=FOLLOWERS&style=for-the-badge&labelColor=171718&color=202022&hide_border=true" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/aldevvv?affiliations=OWNER&label=STARS&style=for-the-badge&labelColor=171718&color=202022&hide_border=true" alt="Total stars on owned repositories" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faldevvv&query=%24.public_repos&label=REPOSITORIES&style=for-the-badge&labelColor=171718&color=202022&hide_border=true" alt="Public repositories" />
 </p>
 
-<!-- Current Streak & Best Streak -->
-
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=aldevvv&hide_total_contributions=true&hide_border=true&background=0D1117&stroke=30363D&ring=C9D1D9&fire=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8B949E&sideLabels=8B949E&dates=8B949E&card_width=650&card_height=190"
-    alt="Current Streak and Best Streak"
-    width="85%"
-  />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-streak-bijay-shre-stha.vercel.app%2Fapi%2Fstreak%3Fusername%3Daldevvv&query=%24.currentStreak&label=CURRENT%20STREAK&style=for-the-badge&labelColor=171718&color=202022&hide_border=true" alt="Current contribution streak" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-streak-bijay-shre-stha.vercel.app%2Fapi%2Fstreak%3Fusername%3Daldevvv&query=%24.longestStreak&label=BEST%20STREAK&style=for-the-badge&labelColor=171718&color=202022&hide_border=true" alt="Best contribution streak" />
 </p>
